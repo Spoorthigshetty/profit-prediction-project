@@ -1,0 +1,14 @@
+﻿# Temporary Office / Windows files
+~$*
+Thumbs.db
+desktop.ini
+
+# Python & Jupyter clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large video recording (host via GitHub Release or Drive instead)
+*.mp4
